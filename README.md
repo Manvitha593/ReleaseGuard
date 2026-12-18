@@ -190,9 +190,9 @@ Add screenshots from your running application to the `docs/screenshots/` folder 
 | `github-actions.png` | A completed CI workflow run |
 
 ```markdown
-![ReleaseGuard dashboard](docs/screenshots/release-dashboard.png)
-![Release details](docs/screenshots/release-details.png)
-![Health check result](docs/screenshots/health-check-result.png)
+![ReleaseGuard dashboard]([docs/screenshots/release-dashboard.png](https://github.com/Manvitha593/ReleaseGuard/blob/main/screenshot/Screenshot%202026-12-18%20211902.png)
+![Release details]([docs/screenshots/release-details.png](https://github.com/Manvitha593/ReleaseGuard/blob/main/screenshot/Screenshot%202026-12-18%20211837.png)
+![Health check result]([docs/screenshots/health-check-result.png](https://github.com/Manvitha593/ReleaseGuard/blob/main/screenshot/Screenshot%202026-12-18%20211808.png)
 ![GitHub Actions workflow](docs/screenshots/github-actions.png)
 ```
 
