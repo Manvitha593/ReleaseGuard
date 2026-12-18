@@ -19,9 +19,3 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 
-# Editor
-.vscode/
-
-# Test artifacts
-screenshots/
-test-results/
