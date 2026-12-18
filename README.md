@@ -240,8 +240,8 @@ The project is a learning-focused prototype that demonstrates how these practice
 
 ## 👩‍💻 Author
 
-**[Your Name]**
-
+**L. Sri Manvitha Reddy**
+Mahatma Gandhi Institute of Technology
 B.Tech – Computer Science and Engineering
 
 - GitHub:https://github.com/Manvitha593
