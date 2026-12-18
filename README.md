@@ -247,8 +247,8 @@ The project is a learning-focused prototype that demonstrates how these practice
 
 B.Tech – Computer Science and Engineering
 
-- GitHub: [YOUR_GITHUB_USERNAME](https://github.com/Manvitha593)
-- LinkedIn: [www.linkedin.com/in/sri-manvitha-lekkala-b06423310]
+- GitHub:https://github.com/Manvitha593
+- LinkedIn: www.linkedin.com/in/sri-manvitha-lekkala-b06423310
 
 ---
 
