@@ -241,8 +241,10 @@ The project is a learning-focused prototype that demonstrates how these practice
 ## 👩‍💻 Author
 
 **L. Sri Manvitha Reddy**
-Mahatma Gandhi Institute of Technology
-B.Tech – Computer Science and Engineering
+
+**Mahatma Gandhi Institute of Technology**
+
+**B.Tech – Computer Science and Engineering**
 
 - GitHub:https://github.com/Manvitha593
 - LinkedIn: www.linkedin.com/in/sri-manvitha-lekkala-b06423310
