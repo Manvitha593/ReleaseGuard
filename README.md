@@ -196,9 +196,6 @@ Add screenshots from your running application to the `docs/screenshots/` folder 
 ![GitHub Actions workflow](docs/screenshots/github-actions.png)
 ```
 
-**Demo video:** [Add your short screen-recording link here]
-
-> Tip: A 60–90 second recording is enough: show the dashboard, register a sample release, run its health check, and finish by showing the Selenium/Actions result. Use a test endpoint and never reveal credentials.
 
 ## 🤖 AI-Assisted Development: How I Used Code0
 
