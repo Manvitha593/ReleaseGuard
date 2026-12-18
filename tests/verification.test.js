@@ -9,7 +9,9 @@ async function verifyRelease(expectedStatus, expectedOutcome, actualStatus) {
 
     try {
         const options = new chrome.Options();
-        options.addArguments('--start-maximized');
+        options.addArguments('--headless=new');
+        options.addArguments('--no-sandbox');
+        options.addArguments('--disable-dev-shm-usage');
 
         driver = await new Builder()
             .forBrowser('chrome')

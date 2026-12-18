@@ -1,0 +1,75 @@
+
+name: ReleaseGuard Selenium CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  selenium-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install backend dependencies
+        run: npm ci
+        working-directory: backend
+
+      - name: Install frontend dependencies
+        run: npm ci
+        working-directory: frontend
+
+      - name: Install Selenium dependencies
+        run: npm ci
+        working-directory: tests
+
+      - name: Build frontend
+        run: npm run build
+        working-directory: frontend
+
+      - name: Start backend
+        run: |
+          nohup node backend/index.js > backend.log 2>&1 &
+        env:
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+          PORT: 5000
+
+      - name: Wait for backend
+        run: |
+          for i in {1..30}; do
+            if curl -fsS http://localhost:5000/api/health; then
+              exit 0
+            fi
+            sleep 2
+          done
+          cat backend.log
+          exit 1
+
+      - name: Start frontend
+        run: |
+          nohup npm run dev -- --host 0.0.0.0 > frontend.log 2>&1 &
+        working-directory: frontend
+
+      - name: Wait for frontend
+        run: |
+          for i in {1..30}; do
+            if curl -fsS http://localhost:5173/register; then
+              exit 0
+            fi
+            sleep 2
+          done
+          cat frontend.log
+          exit 1
+
+      - name: Run Selenium tests
+        run: npm test
+        working-directory: tests
